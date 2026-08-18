@@ -3,13 +3,13 @@ function resolveModel(modelKey) {
     case "fast":
       return {
         provider: "groq",
-        model_id: "llama-3.1-8b-instant",
+        model_id: "openai/gpt-oss-20b",
       };
 
     case "smart":
       return {
         provider: "groq",
-        model_id: "llama-3.3-70b-versatile",
+        model_id: "openai/gpt-oss-120b",
       };
 
     case "powerful":
