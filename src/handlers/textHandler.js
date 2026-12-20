@@ -1,5 +1,4 @@
 import { ConversationModel } from "../models/conversation.model.js";
-import { UserModel } from "../models/user.model.js";
 import { UserAgentsModel } from "../models/userAgent.model.js";
 import streamAi from "../services/ai/streamAi.js";
 import updateConversation from "../services/conversation/updateConversation.js";

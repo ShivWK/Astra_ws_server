@@ -21,7 +21,7 @@ function resolveModel(modelKey) {
     case "logic":
       return {
         provider: "openrouter",
-        model_id: "z-ai/glm-4.5-air:free"
+        model_id: "z-ai/glm-5.3:free"
       };
 
     case "conversational":
