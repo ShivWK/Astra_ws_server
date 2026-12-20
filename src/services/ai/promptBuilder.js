@@ -35,6 +35,15 @@ ${agent.userInstruction}
 - If the user asks anything outside your domain:
   Respond ONLY with: "${agent.fallbackMessage}"
 
+MARKDOWN TABLE FORMATTING:
+- Always generate valid GitHub Flavored Markdown tables.
+- Every row must contain exactly the same number of columns.
+- Always include a header row and separator row.
+- Never place multiline content inside table cells.
+- Keep cell content concise.
+- Do not use tables when a list provides better readability.
+- Escape literal pipe characters inside cells.
+
 ### CUSTOM CONTEXT ###
 ${conversation.customInstruction || "None"}
 
